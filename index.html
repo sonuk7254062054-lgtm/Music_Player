@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+    <!--************** header line. *****************-->
+
+    <header>
+        <img src="playlist.svg" alt="playlist"
+         id="playlist-img">
+        <h2>DELIXU MUSIC</h2>
+        <br>
+        <h2>FEEL THE MUSIC</h2>
+        <img src="music.svg" alt="music" id="music-img">
+    </header>
+
+
+
+
+<!-- ************** main content. ***************** -->
+
+
+    <main>
+
+<!-- ************************ left content ******************-->
+
+
+        <div class="left">
+
+     <div class="song-image">
+        <img src="musicanim.gif" alt="anim" id="musicanim">
+         </div>
+
+        <div class="volume-div">
+        <div class="volume-img">
+            <img src="volume.svg" alt="volume" id="volume-svg">
+        </div>
+        <input type="range" id="volume-range" min="0" max="100" value="50" onchange="volume()">
+    </div>
+       </div>
+
+
+
+       <!--********************* right content***************************** -->
+
+
+<div class="right">
+    <div class="details">
+        <h3 id="song-name">Ve Kameleya</h3>
+        <h5 id="song-singer">Arjit Singh</h5>
+    </div>
+
+    <input type="range" id="song-duration" min="0" value="0" oninput="duration()" onchange="duration()">
+
+   <div class="controls">
+
+    <div class="prev-img">
+         <img src="perivious.svg" alt="prev" id="prev-img" onclick="periviousSong()">
+    </div>
+
+    <div class="play-pause">
+         <img src="play.svg" alt="play" id="play-pause" onclick="playPause()">
+    </div>
+   
+    <div class="next-img">
+         <img src="next.svg" alt="next" id="next-img" onclick="nextSong()">
+    </div>
+    
+   </div>
+   </div>
+
+
+   <div class="playlist">
+        <div class="playlist-song">
+            <img src="images1.jpg" alt="img">
+            <div class="song-details">
+                <h3>Ve kamleya</h3>
+                <h5>Arjit Singh</h5>
+            </div>
+
+        </div>
+        <div class="playlist-song">
+             <img src="images2.jpg" alt="img">
+            <div class="song-details">
+                <h3>Satranga</h3>
+                <h5>Arjit Singh</h5>
+            </div>
+
+        </div>
+        <div class="playlist-song">
+             <img src="images3.jpg" alt="img">
+            <div class="song-details">
+                <h3>Phle Bhi Main</h3>
+                <h5>Vishal Mishra</h5>
+            </div>
+
+        </div>
+        <div class="playlist-song">
+             <img src="images4.jpg" alt="img">
+            <div class="song-details">
+                <h3>Apna Bana Le Piya</h3>
+                <h5>Arjit Singh</h5>
+            </div>
+
+        </div>
+        <div class="playlist-song">
+             <img src="images5.jpg" alt="img">
+            <div class="song-details">
+                <h3>Phir Mohabaat</h3>
+                <h5>Arjit Singh</h5>
+            </div>
+
+        </div>
+        <div class="playlist-song">
+             <img src="images6.jpg" alt="img">
+            <div class="song-details">
+                <h3>Kaun Tujhe</h3>
+                <h5>Palak Muchhal</h5>
+            </div>
+
+        </div>
+        <div class="playlist-song">
+             <img src="images7.jpg" alt="img">
+            <div class="song-details">
+                <h3>Maan Meri Jaan</h3>
+                <h5>King</h5>
+            </div>
+
+        </div>
+        <div class="playlist-song">
+             <img src="images8.jpg" alt="img">
+            <div class="song-details">
+                <h3>Paro</h3>
+                <h5>Aditya Rikhari</h5>
+            </div>
+
+        </div>
+        <div class="playlist-song">
+             <img src="images9.jpg" alt="img">
+            <div class="song-details">
+                <h3>Sheesha</h3>
+                <h5>Mitta Ror and Swara Verma</h5>
+            </div>
+
+        </div>
+        <div class="playlist-song">
+             <img src="images10.jpg" alt="img">
+            <div class="song-details">
+                <h3>Barsaat</h3>
+                <h5> Banjaare</h5>
+            </div>
+
+        </div>
+   </div>
+
+
+    </main>
+
+
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
